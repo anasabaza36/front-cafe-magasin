@@ -1,0 +1,49 @@
+:host {
+  display: block;
+}
+
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  background: linear-gradient(130deg, #f5f7fa 0%, #e4ecf5 100%);
+}
+
+.sidebar {
+  background: #102a43;
+  color: #fff;
+  padding: 1rem;
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+}
+
+.sidebar a {
+  color: #c3d5e6;
+  text-decoration: none;
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #1f4d7a;
+  color: #fff;
+}
+
+.main {
+  padding: 1rem;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 0;
+    z-index: 8;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
